@@ -654,7 +654,7 @@
 						"Light/Dark mode"
 					],
 					"technologies": ["HTML", "CSS", "JavaScript"],
-					"link": "https://planmyexams.gabrielepedesini.com",
+					"link": "https://planmyexams.vercel.app/",
 					"github": "https://github.com/gabrielepedesini/planmyexams",
 					"img": true
 				},
